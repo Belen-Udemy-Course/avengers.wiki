@@ -3,4 +3,4 @@
 Hola mundillo
 
 ### Para mayor información
-Escribíme acá
+[Escribime acá](Contact)
